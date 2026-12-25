@@ -1,0 +1,20 @@
+{
+  "publish": true,
+  "name": "AVONET Explorer",
+  "description": "An interactive site to explore the shape, ecology and geography of 11,009 bird species.",
+  "language": "en",
+  "tags": ["dataviz", "web", "javascript", "d3", "birds"],
+  "color": "#1f7a8c",
+  "pattern": "dots",
+  "font": "normal",
+  "cover": "cover.png",
+  "links": [
+    { "text": "Open the explorer", "url": "https://ivan-horoshko.github.io/AVONET_Explorer/" },
+    { "text": "Code on GitHub", "url": "https://github.com/ivan-horoshko/AVONET_Explorer" }
+  ],
+  "repository": "ivan-horoshko/AVONET_Explorer",
+  "people": [
+    { "github": "ivan-horoshko", "role": "Creator" },
+    { "github": "goncalooliveirasilva", "role": "Creator" }
+  ]
+}
